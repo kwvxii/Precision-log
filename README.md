@@ -1,6 +1,6 @@
-# Next.js
+# Precision Logistics
 
-A modern Next.js 15 application built with TypeScript and Tailwind CSS.
+A modern logistics management platform built with Next.js 15, TypeScript, and Tailwind CSS.
 
 ## 🚀 Features
 
@@ -28,24 +28,35 @@ A modern Next.js 15 application built with TypeScript and Tailwind CSS.
 ## 📁 Project Structure
 
 ```
-nextjs/
-├── public/             # Static assets
+precision-log/
+├── public/                 # Static assets
 ├── src/
-│   ├── app/            # App router components
-│   │   ├── layout.tsx  # Root layout component
-│   │   └── page.tsx    # Main page component
-│   ├── components/     # Reusable UI components
-│   ├── styles/         # Global styles and Tailwind configuration
-├── next.config.mjs     # Next.js configuration
-├── package.json        # Project dependencies and scripts
-├── postcss.config.js   # PostCSS configuration
-└── tailwind.config.js  # Tailwind CSS configuration
-
+│   ├── app/                # App router pages
+│   │   ├── homepage/       # Homepage
+│   │   ├── services-overview/  # Services page
+│   │   ├── about-us/       # About page
+│   │   ├── contact-hub/    # Contact page
+│   │   ├── client-portal/  # Client portal
+│   │   ├── global-network/ # Global network page
+│   │   └── layout.tsx      # Root layout component
+│   ├── components/         # Reusable UI components
+│   │   ├── common/         # Common components (Header, etc.)
+│   │   └── ui/             # UI components (AppIcon, AppImage)
+│   └── styles/             # Global styles and Tailwind configuration
+├── next.config.mjs         # Next.js configuration
+├── package.json            # Project dependencies and scripts
+├── postcss.config.js       # PostCSS configuration
+└── tailwind.config.js      # Tailwind CSS configuration
 ```
 
-## 🧩 Page Editing
+## 🧩 Pages
 
-You can start editing the page by modifying `src/app/page.tsx`. The page auto-updates as you edit the file.
+- **Homepage** (`/homepage`) - Main landing page with services overview
+- **Services** (`/services-overview`) - Comprehensive logistics services
+- **About Us** (`/about-us`) - Company story and team
+- **Contact Hub** (`/contact-hub`) - Contact information and forms
+- **Client Portal** (`/client-portal`) - Dashboard for clients
+- **Global Network** (`/global-network`) - Partnership network map
 
 ## 🎨 Styling
 
@@ -84,8 +95,5 @@ You can check out the [Next.js GitHub repository](https://github.com/vercel/next
 
 ## 🙏 Acknowledgments
 
-- Built with [Rocket.new](https://rocket.new)
 - Powered by Next.js and React
 - Styled with Tailwind CSS
-
-Built with ❤️ on Rocket.new
