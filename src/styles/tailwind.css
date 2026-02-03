@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --color-primary: #0A2A4A; /* navy-900 - Core brand authority */
+    --color-primary-foreground: #FFFFFF; /* white - High contrast text */
+    
+    /* Secondary Colors */
+    --color-secondary: #4A90E2; /* blue-500 - Interactive elements */
+    --color-secondary-foreground: #FFFFFF; /* white - Clear readability */
+    
+    /* Accent Colors */
+    --color-accent: #F57C00; /* orange-600 - Critical actions */
+    --color-accent-foreground: #FFFFFF; /* white - Strong contrast */
+    
+    /* Background Colors */
+    --color-background: #FAFBFC; /* gray-50 - Clean canvas */
+    --color-foreground: #1A2B3D; /* slate-900 - Primary text */
+    
+    /* Surface Colors */
+    --color-card: #FFFFFF; /* white - Card backgrounds */
+    --color-card-foreground: #1A2B3D; /* slate-900 - Card text */
+    
+    --color-popover: #FFFFFF; /* white - Popover backgrounds */
+    --color-popover-foreground: #1A2B3D; /* slate-900 - Popover text */
+    
+    --color-muted: #F5F7FA; /* gray-100 - Subtle backgrounds */
+    --color-muted-foreground: #6B7280; /* gray-500 - Secondary text */
+    
+    /* Utility Colors */
+    --color-border: #E5E7EB; /* gray-200 - Subtle borders */
+    --color-input: #E5E7EB; /* gray-200 - Input borders */
+    --color-ring: #4A90E2; /* blue-500 - Focus rings */
+    
+    /* Status Colors */
+    --color-success: #10B981; /* green-500 - Positive indicators */
+    --color-success-foreground: #FFFFFF; /* white - Success text */
+    
+    --color-warning: #F59E0B; /* amber-500 - Attention alerts */
+    --color-warning-foreground: #1A2B3D; /* slate-900 - Warning text */
+    
+    --color-error: #EF4444; /* red-500 - Error states */
+    --color-error-foreground: #FFFFFF; /* white - Error text */
+    
+    --color-destructive: #EF4444; /* red-500 - Destructive actions */
+    --color-destructive-foreground: #FFFFFF; /* white - Destructive text */
+    
+    /* Action Colors */
+    --color-cta: #E65100; /* orange-700 - Primary CTA */
+    --color-cta-foreground: #FFFFFF; /* white - CTA text */
+    
+    /* Text Hierarchy */
+    --color-text-primary: #1A2B3D; /* slate-900 - Main content */
+    --color-text-secondary: #6B7280; /* gray-500 - Supporting text */
+    
+    /* Spacing & Layout */
+    --radius: 0.25rem; /* 4px - Consistent border radius */
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  
+  button, .btn {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 600;
+  }
+  
+  code, pre, .mono {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .animation-delay-150 {
+    animation-delay: 150ms;
+  }
+  
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+  
+  .animation-delay-450 {
+    animation-delay: 450ms;
+  }
+}
